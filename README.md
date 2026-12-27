@@ -54,10 +54,11 @@ A hardened, ad-free, low-CPU **YouTube Music Desktop** build with a custom anima
 # ✨ Features
 
 ✅ **Ad-Free Playback**: Strips `playerAds`, `adPlacements`, `adSlots`, and ad-tracking endpoints automatically.  
+✅ **Minimize Audio-Only (~41 MB RAM)**: Automatically flushes visual/Blink caches and trims Working Set memory on minimize while keeping audio playing seamlessly.  
 ✅ **Custom Animated Loader**: Full-HD `st324-eye` startup & downloader splash with `#07070b` dark shell (zero white flash).  
 ✅ **Low-CPU Glass UI**: Performance-tuned Chromium flags (`--renderer-process-limit=3`, `--js-flags=--max-old-space-size=768`).  
 ✅ **BLA Counter-REA Shield**: All bundles obfuscated (`2/100` exposure score) + Electron Fuses + SHA-256 ASAR verification.  
-✅ **Clean Single-EXE**: Launches directly via `7Kage Music.exe` with custom 7Kage icon resources.
+✅ **Clean Single-EXE**: Standalone `7Kage Music.exe` with custom 7Kage icon & branding across Explorer and Task Manager.
 
 ---
 
