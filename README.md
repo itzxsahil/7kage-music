@@ -21,6 +21,12 @@
   <img src="assets/project-banner.svg" width="100%" alt="7Kage Music Animated Banner" />
 </p>
 
+### 📊 Task Manager Usage (66.1 MB RAM • 0.4% CPU)
+
+<p align="center">
+  <img src="assets/task-manager-ram.png" width="85%" alt="7Kage Music Task Manager RAM and CPU Usage" />
+</p>
+
 ### 🎬 Smart-Board Tutorial Video (Male Voice Walkthrough)
 
 <p align="center">
